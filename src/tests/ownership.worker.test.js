@@ -12,7 +12,7 @@ test('should process job successfully', async()=>{
 });
 
 test('duplicate job should not re-run', async()=>{
-    const jobId = 'transfer:123';
+    const jobId = 'transfer-123';
 
     await ownershipQueue.add('transfer', {unitId:'123'}, {jobId});
     await ownershipQueue.add('transfer', {unitId:'123'}, {jobId});
